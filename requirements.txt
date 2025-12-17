@@ -1,0 +1,26 @@
+# Flask Web Application
+Flask==3.0.0
+Werkzeug==3.0.1
+
+# Data Processing & Scientific Computing
+numpy==1.24.3
+pandas==2.0.3
+scipy==1.11.1
+
+# Machine Learning
+scikit-learn==1.3.0
+joblib==1.3.2
+
+# Deep Learning (ResNet50 Feature Extraction)
+tensorflow==2.13.0
+keras==2.13.1
+
+# Image Processing
+Pillow==10.0.0
+
+# Excel File Handling
+openpyxl==3.1.2
+
+# Visualization (untuk notebook)
+matplotlib==3.7.2
+seaborn==0.12.2
